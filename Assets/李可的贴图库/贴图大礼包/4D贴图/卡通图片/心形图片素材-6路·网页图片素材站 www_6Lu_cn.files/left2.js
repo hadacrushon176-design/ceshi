@@ -1,0 +1,1 @@
+document.writeln("<iframe id=\"groupIframe\" name=\"groupIframe\" frameborder=\"0\" width=\"468\" height=\"80\" scrolling=\"no\" src=\"http:\/\/group.xiaoi.com\/huodong\/hezuo\/468x80.html?id=265&webid=112495\"><\/iframe>")
