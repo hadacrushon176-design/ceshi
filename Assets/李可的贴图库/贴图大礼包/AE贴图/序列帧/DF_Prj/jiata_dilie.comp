@@ -1,0 +1,482 @@
+Composition {
+	CurrentTime = 28,
+	RenderRange = { 0, 28, },
+	GlobalRange = { 0, 28, },
+	HiQ = true,
+	Version = "Fusion 5.3 build 55",
+	SavedOutputs = 1,
+	HeldTools = 0,
+	DisabledTools = 0,
+	LockedTools = 0,
+	AudioOffset = 0,
+	Resumable = true,
+	OutputClips = {
+		"C:\\temp\\怪物\\通用\\身体\\7\\lie.tga",
+		"C:\\temp\\怪物\\通用\\身体\\3\\lie.tga",
+	},
+	Tools = {
+		Background1 = Background {
+			ExtentSet = false,
+			Inputs = {
+				GlobalOut = Input {
+					Value = 28,
+				},
+				Width = Input {
+					Value = 640,
+				},
+				Height = Input {
+					Value = 480,
+				},
+				TopLeftAlpha = Input {
+					Value = 0,
+				},
+				Gradient = Input {
+					Value = Gradient {
+						Colors = {
+							[0] = { 0, 0, 0, 1, },
+							[1] = { 1, 1, 1, 1, },
+						},
+					},
+				},
+			},
+			ViewInfo = OperatorInfo {
+				Pos = { -69, 86.05, },
+			},
+		},
+		S6PlasmaBolt1_1PercentDrawn = BezierSpline {
+			SplineColor = { Red = 0, Green = 0, Blue = 0, },
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, Flags = { Linear = true, }, },
+				[28] = { 100, Flags = { Linear = true, }, },
+			},
+		},
+		S6PlasmaBolt1PercentDrawn = BezierSpline {
+			SplineColor = { Red = 0, Green = 0, Blue = 0, },
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, Flags = { Linear = true, }, },
+				[28] = { 100, Flags = { Linear = true, }, },
+			},
+		},
+		Resize1_1 = BetterResize {
+			Inputs = {
+				Width = Input {
+					Value = 128,
+				},
+				Height = Input {
+					Value = 64,
+				},
+				PixelAspect = Input {
+					Value = { 1, 1, },
+				},
+				Input = Input {
+					SourceOp = "S6PlasmaBolt1_1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo {
+				Pos = { 242, 175.95, },
+			},
+		},
+		Saver1_1 = Saver {
+			CtrlWZoom = false,
+			Inputs = {
+				Clip = Input {
+					Value = Clip {
+						Filename = "C:\\temp\\怪物\\通用\\身体\\7\\lie.tga",
+						FormatID = "TargaFormat",
+						StartFrame = 0,
+						Length = 0,
+						Multiframe = false,
+						Saving = true,
+						LengthSetManually = false,
+						TrimIn = 0,
+						TrimOut = 4294967295,
+						ExtendFirst = 0,
+						ExtendLast = 0,
+						Loop = 1,
+						Reverse = false,
+						ImportMode = 0,
+						PullOffset = 0,
+						AspectMode = 0,
+						Depth = 0,
+						TimeCode = 0,
+						KeyCode = "",
+						GlobalStart = -1000000000,
+						GlobalEnd = 0,
+					},
+				},
+				OutputFormat = Input {
+					Value = FuID { "TargaFormat", },
+				},
+				SequenceStartFrame = Input {
+					Disabled = true,
+				},
+			},
+			ViewInfo = OperatorInfo {
+				Pos = { 406.564, 173.417, },
+			},
+		},
+		Resize1 = BetterResize {
+			Inputs = {
+				Width = Input {
+					Value = 128,
+				},
+				Height = Input {
+					Value = 64,
+				},
+				PixelAspect = Input {
+					Value = { 1, 1, },
+				},
+				Input = Input {
+					SourceOp = "S6PlasmaBolt1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo {
+				Pos = { 232, 98, },
+			},
+		},
+		Saver1 = Saver {
+			Inputs = {
+				Clip = Input {
+					Value = Clip {
+						Filename = "C:\\temp\\怪物\\通用\\身体\\3\\lie.tga",
+						FormatID = "TargaFormat",
+						StartFrame = 0,
+						Length = 0,
+						Multiframe = false,
+						Saving = true,
+						LengthSetManually = false,
+						TrimIn = 0,
+						TrimOut = 4294967295,
+						ExtendFirst = 0,
+						ExtendLast = 0,
+						Loop = 1,
+						Reverse = false,
+						ImportMode = 0,
+						PullOffset = 0,
+						AspectMode = 0,
+						Depth = 0,
+						TimeCode = 0,
+						KeyCode = "",
+						GlobalStart = -1000000000,
+						GlobalEnd = 0,
+					},
+				},
+				OutputFormat = Input {
+					Value = FuID { "TargaFormat", },
+				},
+				SequenceStartFrame = Input {
+					Disabled = true,
+				},
+			},
+			ViewInfo = OperatorInfo {
+				Pos = { 395.74, 99.4142, },
+			},
+		},
+		Background1_1 = Background {
+			ExtentSet = false,
+			Inputs = {
+				GlobalOut = Input {
+					Value = 28,
+				},
+				Width = Input {
+					Value = 640,
+				},
+				Height = Input {
+					Value = 480,
+				},
+				TopLeftAlpha = Input {
+					Value = 0,
+				},
+				Gradient = Input {
+					Value = Gradient {
+						Colors = {
+							[0] = { 0, 0, 0, 1, },
+							[1] = { 1, 1, 1, 1, },
+						},
+					},
+				},
+			},
+			ViewInfo = OperatorInfo {
+				Pos = { -59, 164, },
+			},
+		},
+		S6PlasmaBolt1_1 = S6.PlasmaBolt {
+			Inputs = {
+				Star = Input {
+					Value = { 0.01953125, 0.96875, },
+				},
+				Endd = Input {
+					Value = { 0.984375, 0.03125, },
+				},
+				Perc = Input {
+					SourceOp = "S6PlasmaBolt1_1PercentDrawn",
+					Source = "Value",
+				},
+				BrDy = Input {
+					Value = 160.2209945,
+				},
+				CouB = Input {
+					Value = 1,
+				},
+				GloR = Input {
+					Value = 0,
+				},
+				Background = Input {
+					SourceOp = "Background1_1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo {
+				Pos = { 106, 174.95, },
+			},
+		},
+		S6PlasmaBolt1 = S6.PlasmaBolt {
+			Inputs = {
+				Star = Input {
+					Value = { 0.9882352948189, 0.0470588244498, },
+				},
+				Endd = Input {
+					Value = { 0.01953125, 0.94921875, },
+				},
+				Perc = Input {
+					SourceOp = "S6PlasmaBolt1PercentDrawn",
+					Source = "Value",
+				},
+				BrDy = Input {
+					Value = 160.2209945,
+				},
+				CouB = Input {
+					Value = 1,
+				},
+				GloR = Input {
+					Value = 0,
+				},
+				Background = Input {
+					SourceOp = "Background1",
+					Source = "Output",
+				},
+			},
+			ViewInfo = OperatorInfo {
+				Pos = { 96, 97, },
+			},
+		},
+	},
+	Views = {
+		{
+			Mode = 3,
+			LayoutPreset = 0,
+			Left = 0,
+			Top = 0,
+			Width = 800,
+			Height = 460,
+			Views = {
+				Main = MultiView {
+					Active = "Flow",
+					Flow = FlowView {
+						Flags = {
+							Navigator = true,
+							AutoSnap = true,
+							RemoveRouters = true,
+						},
+						NavigatorSize = { 100, 100, },
+						Direction = "Horizontal",
+						PipeStyle = "Direct",
+						Scale = 1,
+						Offset = { 186.436, 197.583, },
+					},
+					Console = ConsoleView {
+						Show = {
+						},
+						History = {
+						},
+					},
+					Timeline = TimelineView {
+						TreeControlState = {
+						},
+						DisplayMode = "All Tools",
+						ShowCurrentTimeTools = false,
+						Filter = "Show All",
+						ShowSelectedTools = false,
+						ShowAnimatedToolsOnly = false,
+						ShowEditBoxes = false,
+						KeyFrameView = {
+							Position = { Left = 130, Bottom = 325, },
+							ScaleX = 1.88034188034188,
+							OffsetX = -67.6923076923077,
+							OffsetY = 0,
+							AutoScaling = true,
+							AutoSnapTo = "frame",
+							AutoSnapToGuidelines = true,
+							GuidelinesSnapTo = "frame",
+						},
+						Spreadsheet = { LeftPos = 130, Visible = false, },
+					},
+					Spline = SplineEditorView {
+						LeftPos = 225,
+						ScaleX = 0.2,
+						ScaleY = 0.0034965034965035,
+						OffsetX = -3.6,
+						OffsetY = 0,
+						AutoScaling = true,
+						AutoSnapTo = "frame",
+						AutoSnapToGuidelines = true,
+						GuidelinesSnapTo = "frame",
+						ShowKeyMarkers = false,
+						IndependentHandles = false,
+						ShowNonSplineModifiers = false,
+						ShowOneToolOnly = false,
+						ShowSelectedTools = false,
+						ShowAllInputs = false,
+						Filter = "Show All",
+					},
+				},
+				Controls = MultiView {
+					Active = "Tools",
+				},
+				Time = {
+					VisibleRange = { 0, 28, },
+				},
+			},
+			Layout = {
+				Columns = 2,
+				RatioX = 1,
+				RatioY = 1,
+				{
+					Rows = 3,
+					RatioX = 0.710500490677135,
+					RatioY = 113.66715542522,
+					{
+						Columns = 2,
+						RatioX = 1,
+						RatioY = 0.64792899408284,
+						{
+							ID = "Left",
+							RatioX = 0.854368932038835,
+							RatioY = 98.6,
+							Pop = true,
+						},
+						{
+							ID = "Right",
+							RatioX = 0.145631067961165,
+							Pop = true,
+						},
+						Pop = true,
+					},
+					{
+						ID = "Main",
+						RatioY = 0.272189349112426,
+						Pop = true,
+					},
+					{
+						ID = "Time",
+						SnapY = 52,
+						Flat = true,
+					},
+				},
+				{
+					Rows = 2,
+					PixelX = 293,
+					{
+						ID = "Controls",
+						RatioX = 1,
+						RatioY = 1,
+					},
+					{
+						ID = "Transport",
+						FixedY = -2,
+					},
+				},
+			},
+		},
+	},
+	Prefs = {
+		Comp = {
+			Interactive = {
+				Proxy = {
+					Auto = false,
+				},
+				SelectiveUpdate = 0,
+			},
+			Views = {
+				Right = {
+					Viewer = {
+						ShowControls = true,
+						CheckerUnderlay = true,
+						Smooth = true,
+					},
+					ViewLUT = {
+					},
+				},
+				Left = {
+					Viewer = {
+					},
+					ViewLUT = {
+					},
+				},
+			},
+			FrameFormat = {
+				Width = 640,
+				Height = 480,
+				Rate = 14,
+				GuideRatio = 1.31619537275064,
+			},
+			LastFile = "F:\\Effect_Prj\\par\\Fire\\Render_Image\\Nuck_boom0000.tga",
+			Unsorted = {
+				GlobalEnd = 28,
+				RenderSettings = {
+					Configs = {
+						Preview = {
+							StepRender = false,
+							PriorityClasses = "all",
+							CustomAspect = true,
+							StepSize = 5,
+							SizeType = 1,
+							CustomHeight = 160,
+							ShowSlaves = false,
+							CustomWidth = 200,
+							MotionBlur = true,
+							UpdateMode = "Some",
+							UseNetwork = false,
+							Quality = false,
+						},
+						Final = {
+							StepRender = false,
+							PriorityClasses = "all",
+							CustomAspect = true,
+							StepSize = 5,
+							SizeType = 1,
+							CustomHeight = 160,
+							ShowSlaves = false,
+							CustomWidth = 200,
+							MotionBlur = true,
+							UpdateMode = "Some",
+							UseNetwork = false,
+							Quality = true,
+						},
+					},
+					PreviewConfig = "Preview",
+					CurrentConfig = "Final",
+				},
+			},
+			SplineEditor = {
+				AutoSnap = {
+					Keys = 18,
+				},
+			},
+			Timeline = {
+				ViewFilterMode = 0,
+			},
+			FilterModeName = "Show All",
+			Paths = {
+			},
+			QuickTime = {
+			},
+		},
+	},
+}
+
+ 
